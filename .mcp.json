@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "comfyui-cloud": {
+      "type": "http",
+      "url": "https://cloud.comfy.org/mcp",
+      "headers": {
+        "X-API-Key": "comfyui-a1bee1d6995435df4cfc93c387379b62cd57aed752744fbcdac4e9d188ab7246"
+      }
+    }
+  }
+}
